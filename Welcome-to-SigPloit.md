@@ -6,4 +6,4 @@ SigPloit is a project that aims to help telecom security researchers and telecom
 * 4G Data - Diameter
 * 4G VoIP services - SIP
 
-
+This wiki will provide a step by step introductory to each of these protocols along a brief description about the mobile architecture along with the important nodes and their functionality.As well as how to use the tool.
