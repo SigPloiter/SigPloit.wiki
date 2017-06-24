@@ -18,3 +18,5 @@ As the above figure , there are several important nodes that needs be familiariz
 **Mobile Switching Centre (MSC):** Each group of cells/BTS/towers are connected to an MSC. The MSC is responsible to route and switch calls,SMS and data from and to the subscribers attached to it.
 
 **Short Message Switching Centre (SMSC):** Responsible for sending and delivering short messages (SMS) to subscribers.
+
+**Signal Transfer Point (STP):** It acts as the gateway (i.e router) of the operators,which is responsible for all the routing, path determination and relaying of the SS7 messages.
