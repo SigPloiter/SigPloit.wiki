@@ -1,6 +1,10 @@
 # 2G/3G Architecture
 ![](https://image.slidesharecdn.com/2553-original-31c3-ss7-locate-track-manipulate-170504203425/95/ss7-locate-track-manipulate-7-638.jpg?cb=1493930134)
 
+reference: Tobias Engel, SS7-Locate-Track-maniuplate
+Presentation: https://berlin.ccc.de/~tobias/31c3-ss7-locate-track-manipulate.pdf
+Video: https://www.youtube.com/watch?v=-wu_pO5Z7Pk
+
 As the above figure , there are several important nodes that needs be familiarized with and what are their functions.
 
 **Home Location Register (HLR):** Each operator has one or more HLR depending on its capacity. HLR operator's database  each subscriber’s profile/info is stored in only one HLR. The HLR hold the below critical info:
