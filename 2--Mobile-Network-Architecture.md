@@ -1,7 +1,7 @@
 # 2G/3G Architecture
 ![](https://image.slidesharecdn.com/2553-original-31c3-ss7-locate-track-manipulate-170504203425/95/ss7-locate-track-manipulate-7-638.jpg?cb=1493930134)
 
-reference: Tobias Engel, SS7-Locate-Track-maniuplate
+Reference: Tobias Engel, SS7-Locate-Track-maniuplate
 Presentation: https://berlin.ccc.de/~tobias/31c3-ss7-locate-track-manipulate.pdf
 Video: https://www.youtube.com/watch?v=-wu_pO5Z7Pk
 
